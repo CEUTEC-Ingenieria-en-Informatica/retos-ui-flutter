@@ -101,3 +101,9 @@ Soluciones de la comunidad: 0. La de referencia de cada reto no se cuenta.
 Los retos, las pruebas y las soluciones de referencia los escribió James V con ayuda de IA, y la comunidad los revisa. Si ves algo raro, abrí un issue.
 
 Licencia [MIT](LICENSE).
+
+## Colaboradores
+
+Gracias a quienes aportan a este repo. Cuando tu PR se fusiona, quien lo revisa te agrega aquí con lo que hiciste.
+
+- [@Dio77799](https://github.com/Dio77799): autor y mantenimiento
